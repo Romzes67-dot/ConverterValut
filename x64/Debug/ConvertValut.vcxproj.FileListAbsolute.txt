@@ -1,0 +1,3 @@
+C:\Users\Roman\source\repos\ConvertValut\ConvertValut\x64\Debug\ConvertValut.vcxproj.AssemblyReference.cache
+C:\Users\Roman\source\repos\ConvertValut\ConvertValut\x64\Debug\ConvertValut.MyForm.resources
+C:\Users\Roman\source\repos\ConvertValut\ConvertValut\x64\Debug\ConvertValut.vcxproj.GenerateResource.cache
